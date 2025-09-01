@@ -1,0 +1,133 @@
+:root {
+    --main-color: #F6F1F8;
+    --padding-size: 1rem;
+    --bg-color: #fbf6f8;
+    --text-color: #0f0e1e;
+    --box-bg: #faeee9;
+    --border-color: #E9ECFF;
+}
+
+.card {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  border-radius: 0.5px;
+  padding: 20px;
+  width: 300px;
+  text-align: center;
+  margin: 50px auto;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+body{
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+
+.head {
+    text-align: center;
+    text-decoration: underline 2px;
+    padding-bottom: 4px;
+    color: var(--text-color);
+}
+
+.light1 {
+  border: 1px solid var(--border-color);
+  border-radius: 3.5px;
+  padding: 5px;
+  width: 350px;
+  display: block;
+  margin: 0 auto;
+}
+
+.profile {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px;
+}
+
+.box1 {
+    background-color: var(--bg-color);
+    padding: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    max-width: 500px;
+    margin: 40px auto;
+    text-align: left;
+    font-size: 15px;
+    color: var(--text-color);
+    align-content: center;
+    width: 45%;
+    padding: 15px;
+}
+
+.box2 {
+    background-color: var(--bg-color);
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    max-width: 500px;
+    margin: 40px auto;
+    text-align: left;
+    font-size: 15px;
+    color: var(--text-color);
+    width: 45%;
+    padding: 15px;
+}
+
+
+.bio {
+  list-style-type: disc;
+  padding-left: 20px;
+  font-size: 15px;
+  color: var(--text-color);
+}
+
+
+.pics {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px auto;
+
+}
+
+.light-img {
+  border: 1px solid var(--border-color);
+  border-radius: 3.5px;
+  padding: 5px;
+  width: 350px;
+  display: block;
+  margin: 0 auto;
+}
+
+
+.button1 {
+    background-color: #CFD9FC;
+    border-color: #CFD9FC;
+    padding: 1%;
+    position: absolute;
+    left: 20px;
+    border-radius: 6px;
+}
+
+.button2 {
+    color: #f0f0f0;
+    background-color: #1B131E;
+    border-color: #1B131E;
+    padding: 1%;
+    position: absolute;
+    right: 20px;
+    border-radius: 6px;
+}
+
+
+
+.button3 {
+  display: block;
+  margin: 20px auto;
+  padding: 1%;
+  background-color: #1B131E;
+  color: #f0f0f0;
+  border: none;
+  border-radius: 6px;
+}
